@@ -1,0 +1,7 @@
+{
+  "name": "DevSpace",
+  "description": "A premium, distraction-free developer dashboard with integrated tools, shortcuts, and AI assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
